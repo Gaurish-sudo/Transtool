@@ -1,3 +1,5 @@
+**Application live at **https://transtool-tex6.onrender.com
+
 # LinguaBridge
 
 A clean, full-stack web application for converting **English text or audio** into **32+ languages** (plus any custom language), complete with verbatim English speech transcription, adjustable tone, pronunciation guides, and spoken audio playback.

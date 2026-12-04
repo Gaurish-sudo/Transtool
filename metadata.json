@@ -1,0 +1,6 @@
+{
+  "name": "LinguaBridge",
+  "description": "Convert English audio or text into 30+ languages with natural transcription, translation, and spoken playback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
